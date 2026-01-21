@@ -1,9 +1,11 @@
 # Sports Betting Business Analysis
 
 ## Descripción del Proyecto
+
 Análisis completo de datos de apuestas deportivas para identificar oportunidades de optimización y crecimiento del negocio.
 
 ## Estructura del Proyecto
+
 ```
 sports_betting_analysis/
 ├── data/              # Datos raw, procesados y resultados
@@ -15,15 +17,18 @@ sports_betting_analysis/
 ```
 
 ## Requisitos
+
 - Python 3.8+
 - Ver requirements.txt para dependencias completas
 
 ## Cómo Usar
+
 1. Colocar datos originales en `data/raw/`
 2. Ejecutar notebooks en orden numérico
 3. Revisar outputs en `outputs/`
 
 ## Entregas
+
 1. Sales Summary
 2. 5+ Insights del negocio
 3. Recomendaciones con análisis cuantitativo
@@ -31,7 +36,9 @@ sports_betting_analysis/
 5. Presentación ejecutiva
 
 ## Autor
-[Tu Nombre]
+
+Omar Cano
 
 ## Fecha
+
 2026-01-21

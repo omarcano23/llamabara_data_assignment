@@ -1,0 +1,57 @@
+# Data Quality Report
+
+Total registros: 840,726
+
+Columnas: 30
+
+
+## Valores nulos
+
+TransId                  0
+TransDate                0
+UserName                 0
+CurrencyStr            157
+Actual_Stake             0
+Odds                     0
+BetType                  0
+Betteam                  0
+Status                   0
+Winlost                  0
+ActualRate               0
+Winlostdate              0
+LiveIndicator            0
+BetGameTime         285193
+MatchId                  0
+SportId                  0
+LeagueId                 0
+WebId                    0
+MaxBet               35464
+Is_Valid_Bet             0
+Actual_Stake_SGD         0
+Winlost_SGD              0
+House_Profit_SGD         0
+Year                     0
+Month                    0
+Month_Name               0
+Day                      0
+DayOfWeek                0
+Hour                     0
+Stake_x_Odds             0
+
+
+
+## Status distribution
+
+Status
+LOSE        465010
+WON         299430
+DRAW         73877
+D.L.VOID      1456
+REFUND         666
+VOID           287
+
+
+
+## Duplicados por TransId
+
+0
